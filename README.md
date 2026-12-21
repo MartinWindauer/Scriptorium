@@ -43,3 +43,5 @@ Catalogue, member and loan records work offline. By default, Scriptorium keeps i
 A personal project by [Martin Windauer](https://github.com/MartinWindauer) · RixaLabs
 
 C# · WPF · SQLite · Source code is private.
+
+Rixa is a private character and is not open source.
