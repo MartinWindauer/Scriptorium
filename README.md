@@ -1,42 +1,40 @@
 # Scriptorium
 
-Eine kleine Windows-Anwendung für die Vereinsbibliothek.
+A small Windows app for managing an association's library.
 
-In unserem Ritterverein sammeln wir Bücher über das Mittelalter, vom historischen Roman bis zur Fachliteratur. Wenn jemand ein Buch mitnimmt, möchte ich beim nächsten Treffen schnell nachsehen können, wer es hat und wann es zurückkommen soll. Dafür habe ich Scriptorium entwickelt.
+I built Scriptorium for my medieval reenactment association. Our collection ranges from historical novels to specialist literature. At our next meeting, I wanted to be able to see who had borrowed a book and when it was due back.
 
-![Leere Bibliothek beim ersten Start](screenshots/bibliothek.png)
+![Scriptorium's empty library on first launch](screenshots/bibliothek.png)
 
-## Ein Buch verleihen
+## Lend a book
 
-1. Den Titel oder Autor suchen. Bei mehreren Exemplaren hilft die Nummer auf dem Buch. Gib die vollständige Exemplar-ID ein, zum Beispiel RB000017.
-2. Das Mitglied auswählen, die Rückgabefrist prüfen und die Ausleihe bestätigen.
-3. Die Übersicht zeigt anstehende Fristen in Gelb und überfällige Bücher in Rot. Bei Bedarf lässt sich eine Erinnerung vorbereiten und ins Mailprogramm kopieren.
+1. Search by title, author, ISBN or barcode. If you have several copies, enter the full copy ID, such as `RB000017`.
+2. Select the member, check the due date and confirm the loan.
+3. The overview shows upcoming returns in yellow and overdue books in red. You can prepare a reminder and copy it into your email app.
 
-Die ISBN ist optional. Jedes Exemplar erhält eine eigene neunstellige numerische Barcodenummer. Du kannst einen vorhandenen Barcode im Buchdialog eintragen und die Nummer per Tastatur oder Scanner suchen.
+The ISBN is optional. Every copy gets a unique nine-digit barcode. You can enter an existing barcode in the book editor and search for it by typing or scanning it.
 
+## Screenshots
 
-## Einblicke
-
-| Übersicht | Ausleihe |
+| Overview | Loans |
 | --- | --- |
-| ![Übersicht ohne Ausleihen](screenshots/uebersicht.png) | ![Ausleihansicht vor der ersten Ausleihe](screenshots/ausleihe.png) |
-| **Mitglieder** | **Einstellungen** |
-| ![Leere Mitgliederliste](screenshots/mitglieder.png) | ![Fristen, Mailvorlagen und Sicherungen](screenshots/einstellungen.png) |
+| ![Overview with no active loans](screenshots/uebersicht.png) | ![Loan screen before the first loan](screenshots/ausleihe.png) |
+| **Members** | **Settings** |
+| ![Empty member list](screenshots/mitglieder.png) | ![Loan periods, email templates and backups](screenshots/einstellungen.png) |
 
-Die Screenshots zeigen Version 1.3.4 vor dem Anlegen der ersten Bücher und Mitglieder.
+These screenshots show the German interface in version 1.3.4 before any books or members have been added.
 
-## Ausprobieren
+## Try it
 
-Unter **Releases** die Datei **Scriptorium.exe** herunterladen und auf Windows 11 x64 mit .NET Framework 4.8 starten. Die Anwendung benötigt keine Installation. Eine neu angelegte Bibliothek startet ohne Bücher, Mitglieder und Ausleihen. Die EXE hat keine digitale Signatur.
+Download a file from [Releases](https://github.com/MartinWindauer/Scriptorium/releases/tag/v1.3.4) and run it on Windows 11 x64 with .NET Framework 4.8. Both executables on that release use the German interface and are unsigned.
 
-## Lokale Daten
+- **Scriptorium.exe** — a fresh library starts with no books, members or loans.
+- **Scriptorium-Demo.exe** — 850 fictional books, 100 fictional members and sample loans in a separate local database.
 
-Bestand, Mitglieder und Ausleihen lassen sich offline verwalten. Scriptorium speichert die SQLite-Datenbank standardmäßig unter `%LOCALAPPDATA%\Scriptorium`. Den Speicherort kannst du in den Einstellungen wechseln. Datenbank und Sicherungen sind unverschlüsselt. Unter **Einstellungen** lassen sich Sicherungen erstellen und wiederherstellen.
+## Local data
 
-Unter **Einstellungen** lassen sich Buchkategorien anlegen und löschen. Bücher aus gelöschten Kategorien wechseln zu „Ohne Kategorie“.
+Catalogue, member and loan records work offline. By default, Scriptorium keeps its SQLite database in `%LOCALAPPDATA%\Scriptorium`. In **Settings**, you can change the storage location, create or restore a backup, and manage book categories. Books from a deleted category move to **Uncategorised** (`Ohne Kategorie` in German). The database and backups are unencrypted.
 
----
+A personal project by [Martin Windauer](https://github.com/MartinWindauer) · RixaLabs
 
-Ein persönliches Projekt von [Martin Windauer](https://github.com/MartinWindauer) · RixaLabs
-
-C# · WPF · SQLite · Der Quellcode bleibt privat.
+C# · WPF · SQLite · Source code is private.
