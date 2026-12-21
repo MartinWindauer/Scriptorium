@@ -26,10 +26,11 @@ These screenshots show the German interface in version 1.3.4 before any books or
 
 ## Try it
 
-Download a file from [Releases](https://github.com/MartinWindauer/Scriptorium/releases/tag/v1.3.4) and run it on Windows 11 x64 with .NET Framework 4.8. Both executables on that release use the German interface and are unsigned.
+Download a file from [Releases](https://github.com/MartinWindauer/Scriptorium/releases/tag/v1.3.4) and run it on Windows 11 x64 with .NET Framework 4.8. The executables are unsigned.
 
-- **Scriptorium.exe** — a fresh library starts with no books, members or loans.
-- **Scriptorium-Demo.exe** — 850 fictional books, 100 fictional members and sample loans in a separate local database.
+- [**Scriptorium-English.exe**](https://github.com/MartinWindauer/Scriptorium/releases/download/v1.3.4/Scriptorium-English.exe) — English interface and help. A fresh library starts empty. Existing installations use the same local database.
+- **Scriptorium.exe** — German interface. A fresh library starts with no books, members or loans.
+- **Scriptorium-Demo.exe** — German demo with 850 fictional books, 100 fictional members and sample loans in a separate local database.
 
 ## Local data
 
